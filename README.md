@@ -1,2 +1,2 @@
-# Calzadop-ShoeStore
+# Calzado-ShoeStore
 venta de zapatos
